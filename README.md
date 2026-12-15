@@ -5,7 +5,7 @@
 <a href="https://ethz-vlg.github.io/dwarfs/"><img src="https://img.shields.io/badge/Project%20Page-009e73?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTEyIDJhMTQuNSAxNC41IDAgMCAwIDAgMjAgMTQuNSAxNC41IDAgMCAwIDAtMjAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D" alt="Project Page"></a>
 <br>
 [**Johannes Weidenfeller**](https://vlg.inf.ethz.ch/team/Johannes-Weidenfeller.html)<sup>1</sup> · 
-Co-authors to be added
+[**Siyu Tang**](https://vlg.inf.ethz.ch/team/Prof-Dr-Siyu-Tang.html)<sup>1</sup>
 <br>
 <sup>1</sup>[ETH Zürich](https://vlg.inf.ethz.ch/)
 </div>
@@ -27,7 +27,7 @@ The code will be released in this repository.
 ```bibtex
 @misc{weidenfeller2026dwarfs,
   title  = {{DWARFS}: Dense Warp Fields for Sparse Surface Reconstruction},
-  author = {Weidenfeller, Johannes and others},
+  author = {Weidenfeller, Johannes and Tang, Siyu},
   year   = {2026}
 }
 ```
